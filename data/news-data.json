@@ -1,6 +1,124 @@
 {
   "articles": [
     {
+      "id": "the-creator-of-pok-mon-go-has-built-an-ai-model-th",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.  The company—a spinout from Niantic,.",
+      "content": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "source": "MIT Technology Review AI",
+      "author": "Amit Katwala",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "category": "release",
+      "tags": [
+        "ai",
+        "ai model"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "readTime": 3,
+      "views": 17907
+    },
+    {
+      "id": "nothing-8217-s-199-notetaking-earbuds-is-the-compa",
+      "title": "Nothing&#8217;s $199 notetaking earbuds is the company&#8217;s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them.",
+      "content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "source": "TechCrunch AI",
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "category": "release",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "readTime": 3,
+      "views": 12299
+    },
+    {
+      "id": "nori-launches-an-ai-agent-to-help-families-manage-",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "content": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "source": "TechCrunch AI",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "category": "release",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "readTime": 3,
+      "views": 11176
+    },
+    {
+      "id": "roblox-brings-its-ai-game-creation-tool-build-to-t",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "summary": "Roblox says Build has been used by more than 1. 3 million players who have used it create more than 300,000 games.",
+      "content": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "source": "TechCrunch AI",
+      "author": "Aisha Malik",
+      "publishedAt": "2026-12-08T15:41:08.000Z",
+      "category": "release",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "readTime": 3,
+      "views": 23475
+    },
+    {
+      "id": "the-new-york-times-sues-spacexai-for-allegedly-tra",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "content": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "source": "TechCrunch AI",
+      "author": "Amanda Silberling",
+      "publishedAt": "2026-12-08T15:01:22.000Z",
+      "category": "regulation",
+      "tags": [
+        "ai",
+        "openai",
+        "OpenAI",
+        "Microsoft"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "readTime": 3,
+      "views": 40567
+    },
+    {
+      "id": "grubhub-co-founder-s-ai-native-food-ordering-start",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi.",
+      "content": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "source": "TechCrunch AI",
+      "author": "Aisha Malik",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "category": "funding",
+      "tags": [
+        "ai",
+        "gpt",
+        "chatgpt"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "readTime": 3,
+      "views": 42126
+    },
+    {
+      "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-g",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to .",
+      "content": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "source": "TechCrunch AI",
+      "author": "Ram Iyer",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "category": "research",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "readTime": 3,
+      "views": 28899
+    },
+    {
       "id": "instinct-and-doordash-team-up-for-agent-led-delive",
       "title": "Instinct and DoorDash team up for agent-led deliveries",
       "summary": "Want AI to order a burrito for you.  A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
@@ -15,7 +133,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "readTime": 3,
-      "views": 16756
+      "views": 53205
     },
     {
       "id": "nvidia-8217-s-secret-deal-with-beijing-regulators-",
@@ -32,7 +150,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "readTime": 3,
-      "views": 21222
+      "views": 9150
     },
     {
       "id": "suno-wants-to-redefine-what-counts-as-ai-generated",
@@ -48,7 +166,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "readTime": 3,
-      "views": 13449
+      "views": 44925
     },
     {
       "id": "ai-s-cryptography-scare-exposed-a-communication-pr",
@@ -64,7 +182,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "readTime": 3,
-      "views": 22760
+      "views": 47596
     },
     {
       "id": "openai-seeks-to-dismiss-school-shooting-lawsuits-a",
@@ -84,7 +202,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "readTime": 3,
-      "views": 41254
+      "views": 16437
     },
     {
       "id": "tesla-spacex-call-off-merger-over-disagreements-on",
@@ -100,7 +218,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
       "readTime": 3,
-      "views": 14728
+      "views": 36387
     },
     {
       "id": "qiz-security-raises-19m-series-a-promising-better-",
@@ -116,7 +234,25 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
       "readTime": 3,
-      "views": 39315
+      "views": 13736
+    },
+    {
+      "id": "openai-8217-s-chief-scientist-we-must-establish-a-",
+      "title": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.  “The scenario I am most concerned about is that we will enter an ar.",
+      "content": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
+      "source": "MIT Technology Review AI",
+      "author": "Will Douglas Heaven",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "category": "research",
+      "tags": [
+        "ai",
+        "openai",
+        "OpenAI"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "readTime": 3,
+      "views": 34119
     },
     {
       "id": "vibe-coding-startup-anything-shuts-down-its-ai-app",
@@ -132,7 +268,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "readTime": 3,
-      "views": 52693
+      "views": 26151
     },
     {
       "id": "pangram-ceo-says-we-should-not-pretend-its-ai-dete",
@@ -148,127 +284,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
       "readTime": 3,
-      "views": 7354
-    },
-    {
-      "id": "openai-and-anthropic-say-newfound-cryptography-vul",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "content": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "source": "TechCrunch AI",
-      "author": "Anthony Ha",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
-      "category": "release",
-      "tags": [
-        "ai",
-        "openai",
-        "anthropic",
-        "OpenAI",
-        "Anthropic"
-      ],
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "readTime": 3,
-      "views": 29410
-    },
-    {
-      "id": "youtube-says-it-s-cutting-off-fully-ai-tracks-from",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "content": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "source": "TechCrunch AI",
-      "author": "Anthony Ha",
-      "publishedAt": "2026-12-05T18:51:03.000Z",
-      "category": "release",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "readTime": 3,
-      "views": 25838
-    },
-    {
-      "id": "jensen-huang-does-not-recall",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "content": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "source": "TechCrunch AI",
-      "author": "Anthony Ha",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
-      "category": "release",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "readTime": 3,
-      "views": 27148
-    },
-    {
-      "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.",
-      "content": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "source": "TechCrunch AI",
-      "author": "Julie Bort",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "category": "release",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "readTime": 3,
-      "views": 21892
-    },
-    {
-      "id": "openai-8217-s-annualized-revenue-reportedly-hovers",
-      "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "content": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "source": "TechCrunch AI",
-      "author": "Julie Bort",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
-      "category": "market",
-      "tags": [
-        "ai",
-        "openai",
-        "OpenAI"
-      ],
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "readTime": 3,
-      "views": 24409
-    },
-    {
-      "id": "openai-is-restricting-its-independent-evaluators-a",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "content": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "source": "TechCrunch AI",
-      "author": "Tim Fernholz",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "category": "research",
-      "tags": [
-        "ai",
-        "openai",
-        "OpenAI"
-      ],
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "readTime": 3,
-      "views": 50063
-    },
-    {
-      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-c",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "content": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "source": "TechCrunch AI",
-      "author": "Aditya Mehta",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "category": "release",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "readTime": 3,
-      "views": 25562
+      "views": 50357
     },
     {
       "id": "rethinking-governance-for-ai-at-scale",
@@ -284,7 +300,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "readTime": 3,
-      "views": 32434
+      "views": 33938
     },
     {
       "id": "building-for-two-complementary-modes-of-ai-work",
@@ -300,7 +316,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "readTime": 3,
-      "views": 48069
+      "views": 52820
     },
     {
       "id": "building-the-next-cognitive-network",
@@ -314,38 +330,21 @@
       "tags": [],
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "readTime": 3,
-      "views": 45814
-    },
-    {
-      "id": "securing-the-enterprise-with-ai-detection-and-resp",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing.  It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and .",
-      "content": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "source": "MIT Technology Review AI",
-      "author": "MIT Technology Review Insights",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "category": "research",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "readTime": 3,
-      "views": 51881
+      "views": 11285
     }
   ],
-  "lastUpdated": "2026-12-08T01:18:43.301Z",
+  "lastUpdated": "2026-12-08T17:41:52.652Z",
   "version": "1.0",
   "totalArticles": 20,
   "sources": [
-    "TechCrunch AI",
-    "MIT Technology Review AI"
+    "MIT Technology Review AI",
+    "TechCrunch AI"
   ],
   "categories": [
-    "partnership",
-    "regulation",
     "release",
-    "research",
+    "regulation",
     "funding",
-    "market"
+    "research",
+    "partnership"
   ]
 }
