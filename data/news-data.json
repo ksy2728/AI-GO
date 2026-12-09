@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "id": "microsoft-calls-for-ai-laws-warning-that-agents-ar",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand.  It is calling for immediate regulation.",
+      "content": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "source": "TechCrunch AI",
+      "author": "Julie Bort",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "category": "regulation",
+      "tags": [
+        "ai",
+        "Microsoft"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "readTime": 3,
+      "views": 16815
+    },
+    {
+      "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-go",
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch.  “And we think t.",
+      "content": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "source": "TechCrunch AI",
+      "author": "Russell Brandom",
+      "publishedAt": "2026-12-08T20:32:13.000Z",
+      "category": "funding",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "readTime": 3,
+      "views": 6635
+    },
+    {
+      "id": "anthropic-bans-use-of-claude-to-research-vulnerabi",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "content": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "source": "TechCrunch AI",
+      "author": "Lucas Ropek",
+      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "category": "release",
+      "tags": [
+        "ai",
+        "anthropic",
+        "claude",
+        "Anthropic"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "readTime": 3,
+      "views": 21682
+    },
+    {
+      "id": "quiver-debuts-a-newsreader-that-uses-ai-to-organiz",
+      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "content": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "source": "TechCrunch AI",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-08T18:04:02.000Z",
+      "category": "release",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "readTime": 3,
+      "views": 8015
+    },
+    {
+      "id": "canva-launches-cora-a-new-ai-assistant-after-layof",
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown.",
+      "content": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "source": "TechCrunch AI",
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "category": "release",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "readTime": 3,
+      "views": 27680
+    },
+    {
       "id": "the-creator-of-pok-mon-go-has-built-an-ai-model-th",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.  The company—a spinout from Niantic,.",
@@ -15,23 +99,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "readTime": 3,
-      "views": 17907
-    },
-    {
-      "id": "nothing-8217-s-199-notetaking-earbuds-is-the-compa",
-      "title": "Nothing&#8217;s $199 notetaking earbuds is the company&#8217;s first bet at AI productivity",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them.",
-      "content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "source": "TechCrunch AI",
-      "author": "Ivan Mehta",
-      "publishedAt": "2026-12-08T16:00:00.000Z",
-      "category": "release",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "readTime": 3,
-      "views": 12299
+      "views": 15089
     },
     {
       "id": "nori-launches-an-ai-agent-to-help-families-manage-",
@@ -47,13 +115,29 @@
       ],
       "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "readTime": 3,
-      "views": 11176
+      "views": 8347
+    },
+    {
+      "id": "nothing-8217-s-199-notetaking-earbuds-are-the-comp",
+      "title": "Nothing&#8217;s $199 notetaking earbuds are the company&#8217;s first bet at AI productivity",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them.",
+      "content": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "source": "TechCrunch AI",
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "category": "release",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "readTime": 3,
+      "views": 12445
     },
     {
       "id": "roblox-brings-its-ai-game-creation-tool-build-to-t",
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "summary": "Roblox says Build has been used by more than 1. 3 million players who have used it create more than 300,000 games.",
-      "content": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
+      "summary": "Roblox says Build has been used by more than 1. 3 million players to create more than 300,000 games.",
+      "content": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
       "source": "TechCrunch AI",
       "author": "Aisha Malik",
       "publishedAt": "2026-12-08T15:41:08.000Z",
@@ -63,7 +147,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "readTime": 3,
-      "views": 23475
+      "views": 23580
     },
     {
       "id": "the-new-york-times-sues-spacexai-for-allegedly-tra",
@@ -82,11 +166,11 @@
       ],
       "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
       "readTime": 3,
-      "views": 40567
+      "views": 41091
     },
     {
       "id": "grubhub-co-founder-s-ai-native-food-ordering-start",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
       "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on thi.",
       "content": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
       "source": "TechCrunch AI",
@@ -100,7 +184,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "readTime": 3,
-      "views": 42126
+      "views": 49094
     },
     {
       "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-g",
@@ -116,7 +200,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
       "readTime": 3,
-      "views": 28899
+      "views": 8042
     },
     {
       "id": "instinct-and-doordash-team-up-for-agent-led-delive",
@@ -133,7 +217,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
       "readTime": 3,
-      "views": 53205
+      "views": 53807
     },
     {
       "id": "nvidia-8217-s-secret-deal-with-beijing-regulators-",
@@ -150,7 +234,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "readTime": 3,
-      "views": 9150
+      "views": 49505
     },
     {
       "id": "suno-wants-to-redefine-what-counts-as-ai-generated",
@@ -166,7 +250,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "readTime": 3,
-      "views": 44925
+      "views": 42451
     },
     {
       "id": "ai-s-cryptography-scare-exposed-a-communication-pr",
@@ -182,7 +266,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "readTime": 3,
-      "views": 47596
+      "views": 32990
     },
     {
       "id": "openai-seeks-to-dismiss-school-shooting-lawsuits-a",
@@ -202,39 +286,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "readTime": 3,
-      "views": 16437
-    },
-    {
-      "id": "tesla-spacex-call-off-merger-over-disagreements-on",
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "content": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-      "source": "TechCrunch AI",
-      "author": "Ivan Mehta",
-      "publishedAt": "2026-12-07T14:09:15.000Z",
-      "category": "funding",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "readTime": 3,
-      "views": 36387
-    },
-    {
-      "id": "qiz-security-raises-19m-series-a-promising-better-",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "content": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "source": "TechCrunch AI",
-      "author": "Lucas Ropek",
-      "publishedAt": "2026-12-07T13:00:00.000Z",
-      "category": "funding",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "readTime": 3,
-      "views": 13736
+      "views": 52717
     },
     {
       "id": "openai-8217-s-chief-scientist-we-must-establish-a-",
@@ -252,39 +304,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "readTime": 3,
-      "views": 34119
-    },
-    {
-      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "content": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "source": "TechCrunch AI",
-      "author": "Jagmeet Singh",
-      "publishedAt": "2026-12-06T21:42:49.000Z",
-      "category": "funding",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "readTime": 3,
-      "views": 26151
-    },
-    {
-      "id": "pangram-ceo-says-we-should-not-pretend-its-ai-dete",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.",
-      "content": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-      "source": "TechCrunch AI",
-      "author": "Anthony Ha",
-      "publishedAt": "2026-12-06T16:32:36.000Z",
-      "category": "release",
-      "tags": [
-        "ai"
-      ],
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "readTime": 3,
-      "views": 50357
+      "views": 21982
     },
     {
       "id": "rethinking-governance-for-ai-at-scale",
@@ -300,7 +320,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "readTime": 3,
-      "views": 33938
+      "views": 45014
     },
     {
       "id": "building-for-two-complementary-modes-of-ai-work",
@@ -316,34 +336,20 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
       "readTime": 3,
-      "views": 52820
-    },
-    {
-      "id": "building-the-next-cognitive-network",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology.  This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic,.",
-      "content": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
-      "source": "MIT Technology Review AI",
-      "author": "MIT Technology Review Insights",
-      "publishedAt": "2026-12-01T15:00:00.000Z",
-      "category": "research",
-      "tags": [],
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "readTime": 3,
-      "views": 11285
+      "views": 44873
     }
   ],
-  "lastUpdated": "2026-12-08T17:41:52.652Z",
+  "lastUpdated": "2026-12-09T09:48:44.933Z",
   "version": "1.0",
   "totalArticles": 20,
   "sources": [
-    "MIT Technology Review AI",
-    "TechCrunch AI"
+    "TechCrunch AI",
+    "MIT Technology Review AI"
   ],
   "categories": [
-    "release",
     "regulation",
     "funding",
+    "release",
     "research",
     "partnership"
   ]
