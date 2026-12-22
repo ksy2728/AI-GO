@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "ai-in-science-5-existential-questions-answered",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam.  Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with.",
+      "content": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
+      "source": "MIT Technology Review AI",
+      "author": "Daniel Grushkin",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "category": "research",
+      "tags": [
+        "ai"
+      ],
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "readTime": 3,
+      "views": 43116
+    },
+    {
       "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybers",
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -15,7 +31,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "readTime": 3,
-      "views": 47234
+      "views": 23783
     },
     {
       "id": "openai-is-loosening-restrictions-on-its-models-for",
@@ -33,7 +49,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "readTime": 3,
-      "views": 24924
+      "views": 47939
     },
     {
       "id": "google-blames-8216-editorial-lapse-8217-for-delete",
@@ -50,7 +66,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "readTime": 3,
-      "views": 10093
+      "views": 38856
     },
     {
       "id": "anthropic-releases-new-sonnet-and-opus-models-with",
@@ -68,7 +84,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
       "readTime": 3,
-      "views": 46148
+      "views": 23651
     },
     {
       "id": "why-biologists-sense-an-ai-reckoning-ahead",
@@ -86,7 +102,7 @@
       ],
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "readTime": 3,
-      "views": 29761
+      "views": 35140
     },
     {
       "id": "another-ai-employee-leaves-google-over-frontier-pa",
@@ -103,7 +119,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
       "readTime": 3,
-      "views": 42040
+      "views": 30733
     },
     {
       "id": "openai-wants-partners-for-gpt-ada-a-powerful-unrel",
@@ -123,7 +139,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "readTime": 3,
-      "views": 11019
+      "views": 26998
     },
     {
       "id": "proton-takes-on-google-translate-with-a-privacy-fo",
@@ -141,7 +157,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
       "readTime": 3,
-      "views": 33013
+      "views": 25060
     },
     {
       "id": "earendil-releases-pi-roam-an-open-source-agentic-o",
@@ -157,7 +173,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "readTime": 3,
-      "views": 43896
+      "views": 7415
     },
     {
       "id": "openai-s-ai-agents-were-told-to-optimize-chips-the",
@@ -175,7 +191,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "readTime": 3,
-      "views": 43162
+      "views": 16807
     },
     {
       "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-y",
@@ -191,7 +207,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "readTime": 3,
-      "views": 37058
+      "views": 29096
     },
     {
       "id": "openai-thinks-8216-perplexity-8217-could-help-put-",
@@ -210,7 +226,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "readTime": 3,
-      "views": 34888
+      "views": 7743
     },
     {
       "id": "in-india-astrology-apps-have-overtaken-dating-apps",
@@ -226,7 +242,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
       "readTime": 3,
-      "views": 54561
+      "views": 48689
     },
     {
       "id": "8216-dune-8217-director-says-8216-there-s-no-ai-in",
@@ -242,7 +258,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
       "readTime": 3,
-      "views": 38866
+      "views": 26518
     },
     {
       "id": "timoth-e-chalamet-closes-snl-with-a-plea-for-ai-gu",
@@ -258,7 +274,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "readTime": 3,
-      "views": 8057
+      "views": 26995
     },
     {
       "id": "a16z-8217-s-martin-casado-has-been-so-successful-i",
@@ -274,7 +290,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "readTime": 3,
-      "views": 6915
+      "views": 17485
     },
     {
       "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-t",
@@ -290,7 +306,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "readTime": 3,
-      "views": 32116
+      "views": 54603
     },
     {
       "id": "is-anthropic-restricting-ai-research-for-safety-or",
@@ -308,7 +324,7 @@
       ],
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "readTime": 3,
-      "views": 6725
+      "views": 27366
     },
     {
       "id": "a16z-star-martin-casado-on-why-we-shouldn-8217-t-f",
@@ -324,37 +340,20 @@
       ],
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "readTime": 3,
-      "views": 6792
-    },
-    {
-      "id": "eff-calls-on-google-to-let-everyone-turn-off-ai-in",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "content": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "source": "TechCrunch AI",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-18T22:19:44.000Z",
-      "category": "release",
-      "tags": [
-        "ai",
-        "Google"
-      ],
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "readTime": 3,
-      "views": 8656
+      "views": 45306
     }
   ],
-  "lastUpdated": "2026-12-22T05:39:48.258Z",
+  "lastUpdated": "2026-12-22T13:31:00.885Z",
   "version": "1.0",
   "totalArticles": 20,
   "sources": [
-    "TechCrunch AI",
-    "MIT Technology Review AI"
+    "MIT Technology Review AI",
+    "TechCrunch AI"
   ],
   "categories": [
+    "research",
     "release",
     "regulation",
-    "research",
     "market"
   ]
 }
